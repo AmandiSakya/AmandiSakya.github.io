@@ -97,17 +97,13 @@ nav {
 
 /* ---------- Hero ---------- */
 .hero {
-  .hero {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
   justify-content: center;
-  background:
-    linear-gradient(90deg, rgba(13, 9, 11, 0.92) 0%, rgba(13, 9, 11, 0.7) 50%, rgba(13, 9, 11, 0.35) 100%),
-    url("me.jpg") center / cover no-repeat;
+  background: radial-gradient(circle at 80% 20%, rgba(142, 41, 77, 0.65), transparent 55%);
   max-width: none;
   padding-left: max(24px, calc((100% - 1000px) / 2 + 24px));
-}
 }
 
 .eyebrow {
