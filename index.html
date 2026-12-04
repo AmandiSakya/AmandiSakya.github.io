@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Amandi Sakya — computer science student, developer, photographer, and storyteller." />
+  <meta name="theme-color" content="#0D090B" />
   <title>Amandi Sakya | Portfolio & Journal</title>
 
   <!-- Archivo font from Google Fonts -->
@@ -18,11 +20,13 @@
   <header>
     <nav>
       <a href="#home" class="logo">Amandi Sakya<span>.</span></a>
-      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+      <button class="nav-toggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span>
+      </button>
       <ul class="nav-links">
         <li><a href="#about">ABOUT</a></li>
         <li><a href="#projects">PROJECTS</a></li>
-        <li><a href="#journal">JOURNAl</a></li>
+        <li><a href="#journal">JOURNAL</a></li>
         <li><a href="#contact">CONTACT</a></li>
       </ul>
     </nav>
@@ -32,31 +36,44 @@
 
     <!-- HOME -->
     <section id="home" class="hero">
-      <p class="eyebrow">Computer Science Student · Exploring Web Development & Programming</p>
-      <h1>Hi, I'm <span class="accent">Amandi Sakya</span>.</h1>
-      <p class="hero-text">
-        I build things with code and collect stories from the road.
-        This is my corner of the internet.
-      </p>
-      <div class="hero-buttons">
-        <a href="#projects" class="btn">See my projects</a>
-        <a href="#journal" class="btn btn-outline">Read my journal</a>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Exploring web development and programming</p>
+          <h1>Hi, I'm <span class="accent">Amandi</span><br />Sakya.</h1>
+          <p class="hero-text">
+            I build thoughtful things with code and collect beautiful stories
+            from the road. Welcome to my little corner of the internet.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn">Explore my work <span aria-hidden="true">↗</span></a>
+            <a href="#about" class="text-link">More about me <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Portrait of Amandi Sakya">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="portrait-wrap">
+            <img src="me.jpeg" alt="Amandi Sakya beneath a pink sunset sky" class="hero-portrait" />
+          </div>
+        </div>
       </div>
+      <a class="scroll-cue" href="#about" aria-label="Scroll to about section"><span></span></a>
     </section>
 
     <!-- ABOUT -->
     <section id="about">
-      <h2>About Me</h2>
-      <img src="me.jpeg" alt="Photo of Amandi Sakya" class="profile-pic" />
+      <p class="section-kicker">01 · A little about me</p>
+      <h2>Where logic meets <em>imagination.</em></h2>
       <div class="about-grid">
-        <p style="text-align: justify;">
+        <p>
           I'm a BSc (Hons) Computer Science undergraduate at SLIIT, passionate about technology, 
           software development, and problem-solving. My academic journey has allowed me to explore different areas of computing, 
           strengthen my programming skills, and turn theoretical knowledge into practical solutions through university projects.
           I'm continuously learning, experimenting with new technologies, and challenging myself to become a better developer. 
           I enjoy exploring ideas, building meaningful applications, and discovering how technology can solve real-world problems.
         </p>
-        <p style="text-align: justify;">
+        <p>
           Beyond the world of code, I'm someone who loves creativity, adventure, and capturing little moments. 
           Photography allows me to see the world from different perspectives, while dancing gives me a way to express myself beyond words.
           Whether it's exploring new places, going on adventures, creating memories with friends, or stepping onto a dance floor, 
@@ -68,63 +85,63 @@
 
     <!-- PROJECTS -->
     <section id="projects">
-      <h2>Projects</h2>
+      <p class="section-kicker">02 · Selected work</p>
+      <h2>Things I've <em>created.</em></h2>
 
-      <h3>University Projects</h3>
-      <div class="card-grid">
+      <div class="card-grid project-grid" id="project-grid">
 
-        <article class="card">
+        <article class="card project-card">
           <h4>SortMate</h4>
           <p>AI-Powered Smart Waste Sorting Bin</p>
           <div class="tags"><span>C++</span><span>Python</span></div>
           <a href="https://github.com/AmandiSakya/SortMate.git" class="card-link">View project →</a>
         </article>
 
-        <article class="card">
+        <article class="card project-card">
           <h4>2-Digit-BCD-Up-Counter</h4>
           <p>A programmable 2-digit BCD up-counter (00–99) designed using digital logic ICs in Proteus. Features automatic target detection, comparator-based stop control, seven-segment displays, and Start/Stop, Pause/Resume and Reset functionality.</p>
           <div class="tags"><span>C</span></div>
           <a href="https://github.com/AmandiSakya/2-Digit-BCD-Up-Counter.git" class="card-link">View project →</a>
         </article>
 
-        <article class="card">
+        <article class="card project-card">
           <h4>Smart-Student-Management-System</h4>
           <p>Payment management module for a School Management System: parents upload payment slips and track paid/pending status and due amounts, while administrators verify slips and update student payment records. Built with Java.</p>
           <div class="tags"><span>java</span><span>Spring Boot(REST API)</span><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
           <a href="https://github.com/AmandiSakya/Smart-Student-Management-System.git" class="card-link">View project →</a>
         </article>
 
-        <article class="card">
+        <article class="card project-card">
           <h4>nexasoft-office-network-design</h4>
           <p>Two-floor wired and wireless office network design for NexaSoft Solutions: logical and physical design, device specifications, and cost estimate. SLIIT IE2004 Computer Networks group project.</p>
           <div class="tags"><span>Cisco Packet Tracer</span></div>
           <a href="https://github.com/AmandiSakya/nexasoft-office-network-design.git" class="card-link">View project →</a>
         </article>
 
-        <article class="card">
+        <article class="card project-card">
           <h4>TicTacToe</h4>
           <p>SLIIT | Year 1 Semester 1 | Programming Methodology Module Assignment | Grade : 85/100</p>
           <div class="tags"><span>C</span></div>
           <a href="https://github.com/AmandiSakya/TicTacToe.git" class="card-link">View project →</a>
         </article>
-
-      </div>
-
-      <h3>Personal Projects</h3>
-      <div class="card-grid">
-
-        <article class="card">
+        <article class="card project-card">
           <h4>Basic-Calculator</h4>
           <p>Final assessment done for the University of Moratuwa Python Certification programme.</p>
           <div class="tags"><span>Python</span></div>
           <a href="https://github.com/AmandiSakya/Calculator.git" class="card-link">View project →</a>
         </article>
       </div>
+      <nav class="project-pagination" aria-label="Project pages">
+        <span class="pagination-label">View projects</span>
+        <button class="page-button active" type="button" data-project-page="1" aria-current="page" aria-controls="project-grid">1</button>
+        <button class="page-button" type="button" data-project-page="2" aria-controls="project-grid">2</button>
+      </nav>
     </section>
 
     <!-- JOURNAL -->
     <section id="journal">
-      <h2>Journal</h2>
+      <p class="section-kicker">03 · Notes along the way</p>
+      <h2>My little <em>journal.</em></h2>
       <p class="section-intro">Travel stories, thoughts, and everything in between.</p>
 
       <div class="card-grid">
@@ -146,9 +163,10 @@
 
     <!-- CONTACT -->
     <section id="contact">
-      <h2>Contact</h2>
+      <p class="section-kicker">04 · Say hello</p>
+      <h2>Let's create something <em>lovely.</em></h2>
       <p class="section-intro">Want to talk code, connect with my socials or both?</p>
-      <a href="amandi.sakya@gmail.com" class="btn">amandi.sakya@gmail.com</a>
+      <a href="mailto:amandi.sakya@gmail.com" class="btn">amandi.sakya@gmail.com <span aria-hidden="true">↗</span></a>
       <div class="socials">
         <a href="https://github.com/AmandiSakya">GitHub</a>
         <a href="http://www.linkedin.com/in/amandi-sakya-815802373">LinkedIn</a>
